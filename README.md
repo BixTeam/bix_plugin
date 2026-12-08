@@ -12,13 +12,7 @@ Claude a usá-lo.
 
 ## Instalar
 
-Pelo diretório de plugins do Claude (busque por "Bix_Ai"). Para testar localmente a partir deste
-repositório:
-
-```
-git clone https://github.com/BixDataTeam/bix_plugin
-claude --plugin-dir ./bix_plugin
-```
+Pelo diretório de plugins do Claude: busque por "Bix_Ai" e instale.
 
 Na primeira vez, o Claude abre o login do Bix_Ai (OAuth). O dono da empresa precisa aprovar a
 conexão de cada pessoa. Para validar: `claude plugin validate . --profile directory`.

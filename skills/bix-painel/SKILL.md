@@ -1,6 +1,6 @@
 ---
 name: bix-painel
-description: Cria e salva um painel (dashboard) vivo com os dados do Bix_Ai, que a empresa abre na tela Painéis. Use quando a pessoa pedir para "salvar um painel", "montar um dashboard" ou "deixar isso atualizado todo dia" com números do ERP.
+description: "Cria e salva um painel (dashboard) vivo com os dados do Bix_Ai, que a empresa abre na tela Painéis. Use quando a pessoa pedir para \"salvar um painel\", \"montar um dashboard\" ou \"deixar isso atualizado todo dia\" com números do ERP."
 ---
 
 # Salvar um painel no Bix_Ai
