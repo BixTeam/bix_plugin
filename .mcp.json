@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "bix-ai": {
+    "bix": {
       "type": "http",
       "url": "https://plugin.bixai.app/plugin"
     }
