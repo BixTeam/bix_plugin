@@ -2,7 +2,7 @@
   "name": "bix",
   "displayName": "Bix",
   "version": "0.1.0",
-  "description": "Bix_Ai: pergunte sobre o seu varejo (vendas, margem, estoque, financeiro do ERP Flex), salve painéis vivos, delegue tarefas às lojas e crie agentes da empresa.",
+  "description": "Bix: pergunte sobre o seu varejo (vendas, margem, estoque, financeiro do ERP Flex), salve painéis vivos, delegue tarefas às lojas e crie agentes da empresa.",
   "author": {
     "name": "Bix",
     "url": "https://plugin.bixai.app"
@@ -18,5 +18,6 @@
     "mcp"
   ],
   "privacyPolicyUrl": "https://plugin.bixai.app/privacy",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "supportUrl": "https://plugin.bixai.app/docs"
 }
