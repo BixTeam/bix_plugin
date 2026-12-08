@@ -1,0 +1,12 @@
+{
+  "name": "bix",
+  "description": "Plugins da Bix Data para o Claude.",
+  "owner": { "name": "Bix Data" },
+  "plugins": [
+    {
+      "name": "bix",
+      "source": "./",
+      "description": "Conecta o Claude ao Bix_Ai: consultas sobre o negócio, painéis, tarefas e agentes."
+    }
+  ]
+}
