@@ -1,6 +1,6 @@
 ---
 name: bix-consulta
-description: "Responde perguntas sobre o varejo com os dados do ERP Flex: vendas, margem, estoque, financeiro e fila. Use para qualquer pergunta sobre números do negócio."
+description: "Responde perguntas sobre o varejo da empresa com os dados do ERP Flex pelo conector Bix_Ai — vendas, faturamento, margem, estoque, ruptura, compras, financeiro, fila de atendimento. Use sempre que a pessoa perguntar números do negócio (ex.: \"quanto vendemos ontem por loja?\", \"o que está em ruptura na loja 2?\", \"margem do mês\")."
 ---
 
 # Consultar o negócio pelo Bix_Ai
