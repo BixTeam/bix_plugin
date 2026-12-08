@@ -1,6 +1,6 @@
 ---
 name: bix-criar-agente
-description: "Cria um agente de IA da empresa no Bix_Ai conversando com o gestor. Use quando o administrador pedir para criar, montar ou configurar um agente (ex.: \"quero um agente que confira a fila\", \"cria um agente de ruptura\"). Conduz a entrevista, mostra uma prévia e só grava com a aprovação."
+description: "Cria um agente da empresa conversando com o gestor, com prévia antes de gravar. Use quando pedirem para criar ou configurar um agente."
 ---
 
 # Criar um agente do Bix_Ai

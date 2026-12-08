@@ -1,6 +1,6 @@
 ---
 name: bix-delegar-tarefa
-description: "Delega uma tarefa ao encarregado de uma loja ou setor pelo Bix_Ai (aparece no celular dele em /campo, com aviso push). Use quando a pessoa pedir para \"pedir ao encarregado\", \"delegar\", \"mandar a loja conferir\" algo."
+description: "Delega uma tarefa ao encarregado de uma loja ou setor, com aviso no celular. Use quando pedirem para delegar ou mandar a loja fazer algo."
 ---
 
 # Delegar tarefa a encarregado
