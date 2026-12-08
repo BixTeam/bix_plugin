@@ -1,4 +1,4 @@
-# Plugin Bix_Ai
+# Plugin Bix
 
 Empacota o conector MCP do Bix_Ai (`https://plugin.bixai.app/plugin`) e as skills que ensinam o
 Claude a usá-lo.
@@ -12,7 +12,7 @@ Claude a usá-lo.
 
 ## Instalar
 
-Pelo diretório de plugins do Claude: busque por "Bix_Ai" e instale.
+Pelo diretório de plugins do Claude: busque por "Bix" e instale.
 
 Na primeira vez, o Claude abre o login do Bix_Ai (OAuth). O dono da empresa precisa aprovar a
 conexão de cada pessoa. Para validar: `claude plugin validate . --profile directory`.
