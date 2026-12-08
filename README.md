@@ -28,9 +28,9 @@ conector remoto. Tudo o que ele faz passa pelo conector `https://plugin.bixai.ap
 - **O que pode gravar:** só as ferramentas de escrita, sempre chamadas após a confirmação da
   pessoa: salvar um painel, delegar uma tarefa a um encarregado e criar um agente da empresa
   (administradores).
-- **Para onde vão os dados:** os resultados das consultas voltam ao Claude (Anthropic) para compor
-  a resposta. O serviço roda em Cloudflare e Supabase; alguns recursos usam a API da Anthropic e o
-  Google (Gemini, para busca semântica e transcrição de áudio).
+- **Para onde vão os dados:** os resultados das consultas voltam ao Claude, na conversa da própria
+  pessoa, para compor a resposta. O serviço roda em Cloudflare e Supabase. Os detalhes de
+  tratamento estão na política de privacidade, abaixo.
 - **Conta e acesso:** é preciso uma conta no Bix_Ai, e o dono da empresa aprova a conexão de cada
   pessoa. O login é feito por OAuth; o plugin **não guarda nem pede senhas ou chaves**.
 - **Política de privacidade:** https://plugin.bixai.app/privacy
