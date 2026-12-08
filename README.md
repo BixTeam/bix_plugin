@@ -7,7 +7,7 @@ Conecta o Claude ao Bix_Ai: consultas sobre o negócio, painéis, tarefas e agen
 No diretório de plugins do Claude, busque por **Bix** e instale. Ou, no Claude Code:
 
 ```
-/plugin marketplace add BixDataTeam/bix_plugin
+/plugin marketplace add BixTeam/bix_plugin
 /plugin install bix@bix
 ```
 
