@@ -1,11 +1,11 @@
 ---
 name: bix-industria
-description: "Analisa a operação da Indústria (unidade 005) no ERP Flex: transferências para as lojas, escoamento pós-transferência e movimentos de compra/consumo/venda da unidade industrial. Use quando a pergunta envolver transferência de mercadoria da indústria para as lojas, perdas na transferência, escoamento de produtos transferidos ou movimentos de compra e consumo da indústria."
+description: "Analisa a operação da Indústria (unidade de produção própria) no ERP Flex: transferências para as lojas, escoamento pós-transferência e movimentos de compra/consumo/venda da unidade industrial. Use quando a pergunta envolver transferência de mercadoria da indústria para as lojas, perdas na transferência, escoamento de produtos transferidos ou movimentos de compra e consumo da indústria."
 ---
 
 # Operação da Indústria
 
-A **Indústria** é a unidade 005 — separada das lojas de varejo (001–004). Produz e transfere mercadoria
+A **Indústria** é a unidade de produção própria da empresa, separada das lojas de varejo. Produz e transfere mercadoria
 (padaria, cozinha, frios, etc.) para as lojas. Tem seu próprio ciclo: compra insumo de fornecedor
 externo, produz internamente e transfere para as lojas, que registram recebimento e eventualmente
 devolvem ou perdem o produto.
@@ -43,7 +43,7 @@ recebido da indústria) e perda estimada (quantidade não vendida × preço méd
   recebimento; aquela foca nos volumes de transferência em si.
 
 ### Movimentos de compra, consumo e venda da indústria
-Use `classificacao_movimento_industria`. Agrupa todos os lançamentos da unidade 005 em
+Use `classificacao_movimento_industria`. Agrupa todos os lançamentos da unidade industrial em
 compra/venda/consumo/devolução/outro por código de documento e tipo, com totais de valor e quantidade.
 - Inclui COMPRA de insumo de fornecedor externo (não só transferência para loja).
 - Suporta comparação temporal com `indicador` — retorna comparação com ano anterior já pronta.
@@ -60,8 +60,8 @@ compra/venda/consumo/devolução/outro por código de documento e tipo, com tota
   (`escoamento_perda_transferencia`) é a perda estimada pelo que ficou encalhado sem vender.
 - **Comparação temporal:** use sempre `indicador` ao comparar períodos — nunca compare meses civis
   de tamanhos diferentes. Siga o campo `leitura` da resposta para a interpretação correta.
-- **Padaria, Cozinha e Hortifruti:** esses departamentos usam desconto no caixa (não oferta
-  cadastrada) para ajustar preço de excesso de produção. Baixo escoamento nesses itens pode indicar
+- **Produção própria:** departamentos de produção própria podem ajustar o preço do excesso com
+  desconto no caixa em vez de oferta cadastrada. Baixo escoamento nesses itens pode indicar
   superprodução, não problema de qualidade.
 
 ## Combinações úteis

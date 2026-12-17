@@ -27,7 +27,7 @@ A classificação é relativa ao universo escolhido (departamento ou Seção), n
 ### Curva por loja e departamento
 Use `curva_abc`. Dentro de cada loja + departamento, ordena produtos por venda (R$) decrescente,
 acumula % de participação e classifica nas 9 faixas A1–C3.
-- Parâmetros: `unidade` (001–004, **obrigatório**), `departamento` (**obrigatório**), `periodo`
+- Parâmetros: `unidade` (código da loja, **obrigatório**), `departamento` (**obrigatório**), `periodo`
   (AAAA-MM, padrão = mês corrente).
 - Devolve para cada produto: código, descrição, venda R$, % de participação, participação acumulada
   e faixa ABC.
@@ -36,11 +36,11 @@ acumula % de participação e classifica nas 9 faixas A1–C3.
 - Para cobertura de estoque em dias por produto use `estoque_cobertura` (bix-estoques).
 
 ### Curva da rede inteira (todas as lojas, por Seção)
-Use `curva_abc_rede`. Soma todas as lojas (001–004) e agrupa por **Seção** (nível 2 de
-`grupos.grup_classificacao`), classificando nas 9 faixas.
+Use `curva_abc_rede`. Soma todas as lojas e agrupa por **Seção** (segundo nível da classificação de grupos),
+classificando nas 9 faixas.
 - Parâmetros: `periodo` (AAAA-MM, padrão = corrente), `secao` (filtro opcional).
-- Devolve todos os produtos sem limite de linhas: `prod_codigo`, `produto`, `secao_nome`,
-  `grupo_codigo`, `venda`, `qtde`, `cmv`, `custo_venda`, `lucro`, `fat_oferta`, `pct_acumulado`, `curva`.
+- Devolve todos os produtos sem limite de linhas: código, descrição, seção, grupo, venda,
+  quantidade, CMV, custo, lucro, venda em oferta, % acumulado e faixa da curva.
 - Diferença do `curva_abc`: não fragmenta por loja, usa Seção (não departamento) como unidade de
   análise e cobre toda a rede de uma vez.
 

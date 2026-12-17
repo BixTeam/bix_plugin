@@ -31,7 +31,7 @@ skill retornam dados direto do plano de contas gerencial e do banco financeiro.
 Use `dre_contabil`. Monta o DRE completo anual mês a mês com subtotais: Receita Bruta, Deduções,
 Receita Líquida, CMV, Lucro Bruto, Despesas Operacionais, EBITDA e Resultado.
 - Parâmetros: `ano` (AAAA, obrigatório).
-- Para margem bruta de mercadoria por loja use `margem_loja` (via `run_erp_sql`).
+- Para margem bruta de mercadoria por loja use `painel_operacoes_loja` (skill bix-operacoes).
 - Para detalhar uma conta específica do DRE use `razao_conta` com o código da conta.
 
 ### Balancete gerencial
@@ -73,8 +73,8 @@ oficial.
 - **Código de conta:** o `razao_conta` exige o código da conta, que vem do `balancete_gerencial`
   ou do `dre_contabil`. Se o usuário citar apenas o nome da conta, use o balancete para localizar
   o código primeiro.
-- **Pendências de não-owner:** usuários admin veem apenas contas de Créditos com Fornecedores
-  (`CONTAS_PENDFIN_PADRAO`). Owners veem todas as contas de pendências.
+- **Pendências de não-owner:** usuários admin veem apenas contas de Créditos com Fornecedores.
+  Owners veem todas as contas de pendências.
 - **DRE vs margem de mercadoria:** `dre_contabil` é o resultado contábil completo; `painel_operacoes_loja`
   e `kpis_historico_departamento` mostram margem bruta de mercadoria (ERP operacional). Os dois podem
   diferir por lançamentos de ajuste contábil.

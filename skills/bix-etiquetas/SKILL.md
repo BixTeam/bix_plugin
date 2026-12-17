@@ -14,7 +14,7 @@ Entregue ao gestor a lista do que precisa ser reimpresso ou corrigido na loja.
 2. No `run_code`, chame `tools.etiquetas_divergentes` com:
    - `desde`: a data pedida, no formato AAAA-MM-DD. Sem data pedida, 7 dias atrás.
    - `unidade`: o código da loja pedida (ex.: "001"). Sem loja pedida, não envie: a conta cobre
-     as lojas 001 a 004, e a resposta deve dizer isso.
+     todas as lojas da empresa, e a resposta deve dizer isso.
 3. Responda em português simples:
    - o período conferido, quantas etiquetas foram conferidas e quantas divergem;
    - por loja, os itens com preço da etiqueta, preço do PDV e diferença, começando pelas maiores;

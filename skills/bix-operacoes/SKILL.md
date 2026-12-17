@@ -41,11 +41,11 @@ dia da semana (segunda a domingo) do mesmo mês do ano anterior para cada loja.
 - Para o valor realizado hoje em tempo real use `vendas_dia_ao_vivo`.
 
 ### Vendas do dia em tempo real (caixa ao vivo)
-Use `vendas_dia_ao_vivo`. Lê direto o banco de caixa (wrpdv) com dados até o momento atual.
+Use `vendas_dia_ao_vivo`. Lê direto o banco do caixa (PDV) com dados até o momento atual.
 - Devolve: venda acumulada (R$), comparação com o mesmo dia da semana no ano anterior, ritmo por hora
   do dia, produtos mais vendidos nas últimas horas e visão por loja.
 - **Restrição:** disponível apenas para usuários owner (dados do caixa em andamento).
-- Os dados vêm do banco `wrpdv`, separado do ERP principal — mais recentes, mas sem histórico longo.
+- Os dados vêm do banco do PDV, separado do ERP principal — mais recentes, mas sem histórico longo.
 - Para o mês completo fechado use `metric_vendas` ou `kpis_historico_departamento`.
 - Para projeção do fechamento use `projecao_vendas_mes`.
 
@@ -55,8 +55,8 @@ Use `vendas_dia_ao_vivo`. Lê direto o banco de caixa (wrpdv) com dados até o m
   fechamento de caixa. `vendas_dia_ao_vivo` é mais recente mas incompleto (dia em andamento).
 - **Comparação correta:** sempre apresente a variação contra o mesmo mês do ano anterior. O painel
   já traz `var_aa` calculado — não recalcule manualmente.
-- **Perda (EPE):** é a quebra de estoque registrada no fechamento de caixa. Departamentos de Padaria
-  e Cozinha concentram a maior parte; compare sempre % de perda sobre venda, não o valor absoluto.
+- **Perda (EPE):** é a quebra de estoque registrada no fechamento de caixa. Departamentos de produção
+  própria costumam concentrar a maior parte; compare sempre % de perda sobre venda, não o valor absoluto.
 - **Ruptura no painel:** o % de ruptura do `painel_operacoes_loja` é pontual (posição atual).
   Para análise detalhada de quais produtos estão zerados use `estoque_ruptura` da skill bix-estoques.
 - **Projeção:** a estimativa usa dias da semana do ano anterior — feriados e datas atípicas podem

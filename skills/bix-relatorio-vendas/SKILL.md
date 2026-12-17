@@ -38,9 +38,9 @@ produto. Veredicto: `valeu` (margem incremental > R$ 1.000), `nao_vale` ou `inde
 ### Participação de oferta e desconto no caixa
 Use `oferta_desconto_loja`. Retorna % de oferta na venda, margem dos itens em oferta e % de desconto
 concedido no caixa por loja.
-- **Atenção:** Padaria Própria, Cozinha e Hortifruti concentram ~73% de todo o desconto da rede sendo
-  apenas ~18% do faturamento. Nesses departamentos o desconto é remarcação de produção própria
-  (excesso de produção), não liberalidade do caixa. Tabacaria também usa desconto no caixa, não oferta.
+- **Atenção:** em departamentos de produção própria, o desconto no caixa costuma ser remarcação de
+  excesso de produção, não liberalidade do caixa. Alguns departamentos usam desconto no caixa em vez
+  de oferta cadastrada.
 - Suporta comparação temporal com `indicador` (MTD, MES, SEMANA, R13, YTD…) — retorna período atual
   E comparação com ano anterior já pronta; siga o campo `leitura` da resposta.
 
@@ -64,8 +64,8 @@ preço (ticket unitário mais baixo). Compara com mesmo período do ano anterior
   `metric_vendas` com `indicador`.
 - **Margem incremental de oferta:** o campo `margem_incremental` já indica se a promoção compensou.
   Não recalcule manualmente.
-- **Desconto ≠ oferta cadastrada:** Padaria, Cozinha, Hortifruti e Tabacaria praticam desconto sem
-  oferta cadastrada — `part_oferta_pct = 0` não significa ausência de promoção nesses departamentos.
+- **Desconto ≠ oferta cadastrada:** departamentos que praticam desconto no caixa sem oferta
+  cadastrada podem ter `part_oferta_pct = 0` sem que isso signifique ausência de promoção.
 - **Efeito mix vs efeito preço:** sempre apresente os dois ao explicar diferença de margem entre lojas.
 
 ## Combinações úteis

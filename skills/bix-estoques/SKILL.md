@@ -47,7 +47,7 @@ custo. Identifica se o estoque está crescendo, estável ou caindo.
 
 ## Regras de análise
 
-- **Dias saudáveis:** entre 24 e 27 dias para o varejo padrão da empresa. Acima de 30 dias,
+- **Dias saudáveis:** entre 24 e 27 dias, a referência padrão do semáforo. Acima de 30 dias,
   investigue excesso por produto com `estoque_excesso`. Abaixo de 20 dias, verifique ruptura.
 - **Priorizar a ruptura:** apresente os itens pela perda estimada em R$/dia — os mais críticos
   primeiro.
