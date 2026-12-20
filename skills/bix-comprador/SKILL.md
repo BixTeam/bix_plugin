@@ -1,34 +1,37 @@
 ---
 name: bix-comprador
-description: "Analisa o desempenho do comprador no ERP Flex: venda, margem, compra, compra×venda e quedas por produto no período fiscal 4-5-4, comparado ao mesmo período do ano anterior. Use quando a pessoa perguntar sobre o desempenho de um comprador, oportunidades de repasse, sobrecompra ou sobre o cockpit de compras."
+description: "Analisa a carteira de compras do ERP Flex por categoria de produto (código de comprador): venda, margem, compra, compra×venda e quedas por produto no período fiscal 4-5-4, comparado ao mesmo período do ano anterior. Use quando a pessoa perguntar sobre oportunidades de repasse, sobrecompra, queda de margem numa categoria ou cockpit de compras."
 ---
 
-# Cockpit do Comprador
+# Cockpit de Compras por Categoria
 
-A análise do comprador usa o **calendário fiscal 4-5-4** — os meses têm 4, 5 ou 4 semanas completas,
+No ERP Flex, cada produto pertence a uma **categoria de compras** (campo `grup_comprador`), que agrupa
+itens comprados do mesmo fornecedor ou segmento. O cockpit analisa o resultado da **carteira de
+produtos** de cada categoria — não é uma avaliação pessoal de funcionários.
+
+A análise usa o **calendário fiscal 4-5-4** — os meses têm 4, 5 ou 4 semanas completas,
 não dias de calendário. Sempre compare o período atual com o **mesmo período fiscal do ano anterior**
 (mesmas semanas, mesmos dias da semana), nunca com o mês do calendário.
 
 ## Quando usar esta skill
 
-- "Como está o comprador X este mês?"
-- "Qual comprador está com margem mais baixa?"
 - "Onde tem sobrecompra?"
-- "O comprador está comprando mais do que vende?"
-- "Quais produtos do comprador X caíram?"
+- "Qual categoria de compras está comprando mais do que vende?"
+- "Quais produtos da categoria X caíram?"
 - "Oportunidade de repasse no departamento Y?"
-- "Resumo de todos os compradores da rede"
+- "Resumo de todas as categorias de compras da rede"
+- "Qual categoria tem margem abaixo da meta?"
 
 ## Como consultar
 
 1. Chame `buscar_tools` com a pergunta e guarde o `acesso`.
-2. Para o resumo de todos os compradores: use `cockpit_comprador` sem filtro de comprador — retorna
-   venda, margem %, compra, compra/venda % e lista de quedas de cada comprador.
-3. Para detalhar um comprador específico: chame `cockpit_comprador` com o comprador — retorna o
+2. Para o resumo de todas as categorias: use `cockpit_comprador` sem filtro — retorna
+   venda, margem %, compra, compra/venda % e lista de quedas de cada categoria.
+3. Para detalhar uma categoria específica: chame `cockpit_comprador` com o código da categoria — retorna o
    resumo mais os produtos com queda (efeito volume e efeito preço separados), os produtos com
    sobrecompra crítica e os maiores desvios de custo entre lojas.
 4. Para compra × venda por produto (sobrecompra, encalhe, desestocando): use
-   `compra_venda_produto` com o departamento ou comprador.
+   `compra_venda_produto` com o departamento ou código de categoria.
 
 ## Regras de análise
 
@@ -47,6 +50,6 @@ não dias de calendário. Sempre compare o período atual com o **mesmo período
 
 ## Combinações úteis
 
-- Cockpit + `compra_venda_produto`: visão completa de um comprador (resultado + posição de compra).
+- Cockpit + `compra_venda_produto`: visão completa da categoria (resultado + posição de compra).
 - Cockpit + `repasse_custo_produto`: identifica queda de margem por custo não repassado.
 - Cockpit + `diagnostico_queda_vendas`: aprofunda a análise de queda de um produto específico.

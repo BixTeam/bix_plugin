@@ -1,6 +1,6 @@
 ---
 name: bix-fila
-description: "Consulta o Bix Fila: fila de atendimento em tempo real, histórico, desempenho de operadores, NPS e senhas. Use quando perguntarem sobre a fila, tempo de espera, operadores, atendimento, desistências ou NPS da empresa."
+description: "Consulta o Bix Fila: fila de atendimento em tempo real, histórico, métricas de atendimento por guichê, NPS e senhas. Use quando perguntarem sobre a fila, tempo de espera, volume de atendimentos, desistências ou NPS da empresa."
 ---
 
 # Consultar o Bix Fila
@@ -13,7 +13,7 @@ Os dados do Bix Fila ficam separados dos dados do ERP. As ferramentas têm o pre
 |---|---|
 | `fila_painel_agora` | Fila em tempo real: quem aguarda, guichês livres, espera atual |
 | `fila_painel_graficos` | Volume e espera ao longo do tempo (gráficos do dashboard) |
-| `fila_painel_operadores` | Desempenho por operador: atendimentos, tempo médio |
+| `fila_painel_operadores` | Métricas de atendimento por guichê: volume e tempo médio |
 | `fila_painel_nps` | NPS e satisfação |
 | `fila_consultar_atendimentos` | Indicadores de atendimento por período |
 | `fila_listar_senhas` | Senhas individuais com detalhe |
