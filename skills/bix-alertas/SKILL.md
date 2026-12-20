@@ -49,7 +49,7 @@ antes de escrever o código do alerta.
 3. Use `buscar_tools` e `run_code` para confirmar que os dados pedidos existem e que a consulta
    retorna o que você espera (teste antes de montar o código do alerta).
 4. Escreva o `codigo`: função async que retorna `{ avisos: [...] }`. Lista vazia = nada a avisar.
-   - Calcule datas dinamicamente (`new Date(Date.now() - 3*3600e3).toISOString().slice(0,10)` = hoje em Brasília).
+   - Calcule as datas dentro do código, sem fixar o dia, usando o horário de Brasília (3 horas atrás de UTC).
    - `chave` identifica o problema sem hora ou número; `mensagem` traz os números e o que fazer.
 5. Com `confirmar: false`, chame `alerta_livre_salvar`. Mostre à pessoa: a condição em português,
    quando o alerta confere, quem é avisado e o que sairia agora — nunca o código.
