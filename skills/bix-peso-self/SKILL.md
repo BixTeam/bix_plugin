@@ -93,7 +93,8 @@ descartadas, confiança e chamadas antes e depois. Item por unidade e item por q
 - Não explique como passar pela conferência sem chamar o supervisor. Para quem cuida do controle, fale
   do ajuste a fazer.
 - **Esta skill analisa produtos, cadastro e lojas, e não pessoas.** Não classifique nem dê nota a
-  funcionário, e não acuse ninguém.
+  funcionário, e não acuse ninguém. `self_divergencias` pode trazer quem liberou cada item: não use
+  esse nome para contar, comparar ou ordenar pessoas. `self_supervisores` não faz parte desta skill.
 
 ## Como responder
 
