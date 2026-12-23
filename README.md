@@ -13,6 +13,9 @@ conexão de cada pessoa.
 
 - Lê dados de negócio da empresa em modo somente leitura, conforme o papel de cada pessoa.
 - Só grava (painel, tarefa, agente) após a confirmação da pessoa.
+- Consulta no servidor do Bix_Ai a lista de ferramentas, o glossário de indicadores e os parâmetros da
+  empresa (por exemplo, a tolerância de peso adotada no self-checkout). O modo de trabalhar de cada
+  skill está escrito nos arquivos deste repositório.
 - O plugin não roda código na sua máquina e não guarda nem pede senhas ou chaves. O login é por OAuth.
 
 Política de privacidade: https://plugin.bixai.app/privacy
