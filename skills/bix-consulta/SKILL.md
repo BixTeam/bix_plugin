@@ -21,8 +21,8 @@ escopo de tabelas de quem está conectado. O dia corrente pode estar incompleto.
 
 - **Faturamento/vendas:** use a métrica canônica `metric_vendas`; não recalcule com SQL livre.
 - **Comparações:** compare com os **mesmos dias da semana** do ano anterior, não com a mesma data.
-- Siga as regras e o glossário que o `buscar_tools` devolver — elas vêm do especialista de negócio e
-  valem mais que qualquer suposição sua.
+- Use as definições do glossário que vêm com o `buscar_tools` (o que entra em cada número, qual data
+  vale) em vez de supor o significado de um indicador.
 - Não invente número. Se a consulta falhar ou o escopo não permitir, diga isso e o que faltou.
 - Nunca grave nada por esta skill: ela só lê. Para salvar painel, delegar tarefa ou criar agente,
   use as skills `bix-painel`, `bix-delegar-tarefa` e `bix-criar-agente`.
